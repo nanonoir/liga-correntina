@@ -10,3 +10,11 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev`
+
+## Tarjeta de partido (implementado)
+
+- Cada partido se muestra en una tarjeta: "Fecha N", nombres de equipo y goles. `App` las lista todas.
+- El ganador va en negrita con la etiqueta "Ganador". Empate: "Empate". Sin jugar: "- : -".
+- Datos de ejemplo: River gana todos sus partidos jugados.
+- Probar: `npm test`, `npm run e2e`, o `npm run dev`.
+- Spec: `specs/tarjeta-partido/spec.md`.

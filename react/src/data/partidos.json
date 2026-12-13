@@ -4,8 +4,8 @@
     "fecha": 1,
     "local": "camba-cua",
     "visitante": "river",
-    "golesLocal": 2,
-    "golesVisitante": 1
+    "golesLocal": 1,
+    "golesVisitante": 2
   },
   {
     "id": 2,
@@ -36,8 +36,8 @@
     "fecha": 2,
     "local": "river",
     "visitante": "mandiyu",
-    "golesLocal": 0,
-    "golesVisitante": 1
+    "golesLocal": 2,
+    "golesVisitante": 0
   },
   {
     "id": 6,
